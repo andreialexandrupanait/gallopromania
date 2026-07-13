@@ -133,3 +133,101 @@ img{height:auto}
     border-radius:8px;
     display:block;
 }
+
+/* ============================================================
+   8. AUDIT VIZUAL — runda 2
+   ============================================================ */
+
+/* --- P1: Hero lizibil (text alb + overlay intunecat) --- */
+.slider-area .single-main-slider{position:relative}
+.slider-area .single-main-slider::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(90deg, rgba(0,0,0,.60) 0%, rgba(0,0,0,.30) 55%, rgba(0,0,0,0) 100%);
+    z-index:1;
+    pointer-events:none;
+}
+.slider-area .single-main-slider .container{position:relative;z-index:2}
+.slider-area .main-hero-content-1 h1{color:#fff;text-shadow:0 2px 14px rgba(0,0,0,.5)}
+.hero-tagline{
+    color:#fff;
+    font-size:19px;
+    font-weight:400;
+    margin:-30px 0 34px;
+    max-width:540px;
+    text-shadow:0 1px 10px rgba(0,0,0,.5);
+}
+.slider-area .coupoun-version-wrap a{color:#fff!important;opacity:.95;transition:color .25s}
+.slider-area .coupoun-version-wrap a:hover{color:#ff6e21!important;opacity:1}
+
+/* --- P1: Text de corp mai lizibil --- */
+body{font-size:15px;line-height:26px}
+p{font-size:15px;line-height:26px}
+@media (max-width:767px){
+    body,p{font-size:15px;line-height:25px}
+    .hero-tagline{font-size:16px;margin:-18px 0 26px}
+}
+
+/* --- P2: Banner-ele paginilor de servicii — titlu vizibil + inaltime redusa --- */
+/* Banner mai mic (tema seta 810px) */
+@media (min-width:992px){
+    .slider-area .slider-height-1{height:460px}
+}
+/* Overlay intunecat ca sa se citeasca titlul pe orice imagine */
+.slider-area .single-main-slider.slider-height-1{position:relative}
+.slider-area .single-main-slider.slider-height-1::before{
+    content:"";position:absolute;inset:0;
+    background:linear-gradient(90deg, rgba(0,0,0,.55) 0%, rgba(0,0,0,.30) 50%, rgba(0,0,0,.05) 100%);
+    z-index:1;pointer-events:none;
+}
+.slider-area .single-main-slider.slider-height-1 .row{position:relative;z-index:2}
+/* Titlu (caption) alb, lizibil */
+.main-slider-content-1 h1,
+.main-slider-content-1 span{color:#fff!important;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.main-slider-content-1 h1{margin:3px 0 26px}
+
+/* --- P2: Radio-uri in ton cu brand-ul (nu albastru) --- */
+input[type="radio"],input[type="checkbox"]{accent-color:#ff6e21}
+
+/* --- P2: Footer — elimina starea "activ" hardcodata pe HOME --- */
+.footer-menu nav ul li a.active{color:inherit;border:0}
+
+/* --- P2: Sistem de butoane unitar (hover consistent) --- */
+.btn-style-2 a,.blog-btn-2 a,.slider-btn-2 a,.toggle-btn a,.loadmore{
+    transition:all .25s ease;
+}
+.btn-style-2 a:hover,.blog-btn-2 a:hover,.toggle-btn a:hover,.loadmore:hover{
+    background:#ff6e21;
+    border-color:#ff6e21;
+    color:#fff;
+}
+
+/* --- P3: Spatiere pagini de servicii (mai putin gol) --- */
+.contact-us-area.pt-120{padding-top:70px}
+.contact-us-area.pb-120{padding-bottom:70px}
+.shop-area.pt-120,.shop-area.pt-115{padding-top:70px}
+.shop-area.pb-120{padding-bottom:60px}
+
+/* --- P3: Home — imaginea nu iese din ecran --- */
+.feature-product-area .container-fluid{overflow:hidden}
+
+/* --- P5: Hover premium pe carduri & galerie --- */
+.shop-instagram-wrap{overflow:hidden;border-radius:6px}
+.shop-instagram-wrap img{transition:transform .5s ease}
+.shop-instagram-wrap:hover img{transform:scale(1.06)}
+.blog-wrap-4 .blog-img-4 img,.single-collection-wrap img{transition:transform .5s ease}
+.blog-wrap-4:hover .blog-img-4 img{transform:scale(1.04)}
+
+/* --- P5: Galerie — semnal de zoom la hover --- */
+.shop-instagram-wrap a.img-popup{position:relative;display:block}
+.shop-instagram-wrap a.img-popup::after{
+    content:"\f00e"; /* fa-search-plus */
+    font-family:FontAwesome;
+    position:absolute;inset:0;
+    display:flex;align-items:center;justify-content:center;
+    font-size:30px;color:#fff;
+    background:rgba(0,0,0,.35);
+    opacity:0;transition:opacity .3s ease;
+}
+.shop-instagram-wrap a.img-popup:hover::after{opacity:1}
