@@ -41,6 +41,34 @@ Site static (HTML/CSS/JS, temă Bootstrap). Acest repository conține versiunea 
 - `.htaccess`: HTTPS + non-www, gzip, cache, headere de securitate
 - Eliminat `error_log` expus; `aria-label` pe iconițe
 
+## Optimizări UX/UI + SEO (runda 2)
+
+**Header & footer**
+- Header refăcut compact, pe **un singur rând** (logo · meniu · social + meniu lateral), **sticky** la scroll cu efect de „shrink”. Meniul unificat și identic pe toate paginile.
+- Footer compactat (padding redus). Hero (slider) redus de la 910px la 600px pe desktop.
+
+**UX/UI**
+- Reparat markup-ul de navigație stricat (dropdown-uri duble/imbricate), eliminat linkul mort `servicii-gallop.html`, marcată pagina activă în meniu.
+- **Galerie**: fotografiile deschid acum **lightbox** (magnific-popup) cu navigare.
+- **Butoane flotante**: WhatsApp (toate paginile) + apel rapid pe mobil.
+- Standardizat email `contact@gallopromania.ro`, corectat „Catier”→„Cartier”, an © 2026.
+
+**Funcționalități**
+- Formular de contact compatibil **GitHub Pages** prin **Web3Forms** (fallback `mail.php` pentru hosting PHP).
+- **Hartă Google** încorporată pe pagina de contact.
+
+**SEO & performanță**
+- JSON-LD `BreadcrumbList` (toate subpaginile) + `Service` (paginile de servicii).
+- `width`/`height` pe imagini (anti-CLS), `preload`+`fetchpriority` pe imaginea hero, `preconnect` la Google Fonts.
+- Eliminate ~33 imagini `.png/.jpg` duplicate nefolosite (**~12 MB**).
+
+**Accesibilitate**
+- `<label>`-uri pe câmpurile formularului, `aria-label`/`aria-expanded` pe butoanele de meniu, opțiune „subject” tradusă.
+
+> ⚠️ **De configurat de către client (2 valori):**
+> 1. `access_key` Web3Forms în `contact-gallop.html` (înlocuiește `INLOCUIESTE_CU_ACCESS_KEY_WEB3FORMS` — gratuit de la [web3forms.com](https://web3forms.com)).
+> 2. ID-ul **GA4** (`G-XXXXXXXXXX`) în blocul gtag din fiecare pagină, dacă vrei Analytics 4.
+
 ## Dezvoltare locală
 
 ```bash

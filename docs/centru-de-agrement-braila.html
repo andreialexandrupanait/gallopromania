@@ -39,8 +39,9 @@
 	============================================ -->
 
     <!-- Bootstrap CSS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="assets/css/vendor/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/custom.css">
     <!-- Google font CSS -->
     <link rel="stylesheet" href="assets/css/vendor/signpainter-housescript.css">
     <!-- Icon Font CSS -->
@@ -57,67 +58,96 @@
     <link rel="stylesheet" href="assets/css/plugins/jquery-ui.css">
     <link rel="stylesheet" href="assets/css/plugins/easyzoom.css">
     <link rel="stylesheet" href="assets/css/style.min.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
 
+    <script type="application/ld+json">
+    {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+                {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "Acasă",
+                      "item": "https://gallopromania.ro/"
+                },
+                {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Agrement",
+                      "item": "https://gallopromania.ro/centru-de-agrement-braila.html"
+                }
+          ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "name": "Centru de agrement cu cai",
+          "description": "Plimbări și activități de agrement cu cai la Gallop Brăila.",
+          "areaServed": {
+                "@type": "City",
+                "name": "Brăila"
+          },
+          "provider": {
+                "@type": "LocalBusiness",
+                "name": "Gallop by Cristina Duțu",
+                "telephone": "+40758892573",
+                "url": "https://gallopromania.ro/"
+          },
+          "url": "https://gallopromania.ro/centru-de-agrement-braila.html"
+    }
+    </script>
 </head>
 
 <body>
 
     <div class="main-wrapper">
-        <header class="header-area">
+        <header class="header-area sticky-header">
             <div class="header-large-device">
-                <div class="container">
-                    <div class="header-ptb-2">
-                        <div class="row align-items-center">
-                            <div class="col-lg-4">
-                              
-                            </div>
-                            <div class="col-lg-4">
-                                <div class="logo logo-width-2 text-center">
-                                    <a href="index.html">
-                                        <img loading="lazy" decoding="async" src="assets/images/logo-gallop.webp" alt="Gallop by Cristina Dutu">
-                                    </a>
-                                </div>
-                            </div>
-                            <div class="col-lg-4">
-                                <div class="header-right-wrap header-right-flex">
-                            
-                                    <div class="same-style same-style-font-dec same-style-mrg-dec-2">
-                                        <a class="clickalbe-button-active" href="#"><i class="fa fa-bars"></i></a>
-                                    </div>
-                                </div>
+                <div class="container-fluid">
+                    <div class="row align-items-center">
+                        <div class="col-xl-2 col-lg-3">
+                            <div class="logo logo-res-lg">
+                                <a href="index.html">
+                                    <img decoding="async" src="assets/images/logo-gallop.webp" alt="Gallop by Cristina Duțu" width="150" height="36">
+                                </a>
                             </div>
                         </div>
-                    </div>
-                    <div class="row align-items-center">
-                        <div class="col-lg-9">
-                            <div class="main-menu menu-lh-2 main-menu-padding-2 menu-text-black">
-                                <nav>
+                        <div class="col-xl-8 col-lg-7">
+                            <div class="main-menu menu-lh-3 main-menu-padding-1 menu-text-black text-center">
+                                <nav aria-label="Meniu principal">
                                     <ul>
-                                        <li><a class="active" href="index.html">HOME</a></li>
+                                        <li><a href="index.html">HOME</a></li>
                                         <li><a href="#">DESPRE GALLOP</a>
-										 <ul class="sub-menu-width">
-                                  <li><a href="desprenoi.html">POVESTEA NOASTRA</a></li>
-                                   <li><a href="galerie-foto.html">GALERIE FOTO</a></li>
-                                            </ul>
-                                        </li>
-                                        <li><a href="centru-de-agrement-braila.html">AGREMENT</a>                                            
-                                        </li>
-                                        <li><a href="#">SEDINTE FOTO</a>										 
                                             <ul class="sub-menu-width">
-                                  <li><a href="sedinte-foto-cu-cai-braila.html">SEDINTE FOTO CU CAI</a></li>
-                                   <li><a href="studio-foto-craciun-braila.html">STUDIO FOTO CRACIUN</a></li>
+                                                <li><a href="desprenoi.html">POVESTEA NOASTRĂ</a></li>
+                                                <li><a href="galerie-foto.html">GALERIE FOTO</a></li>
                                             </ul>
                                         </li>
-                                        <li><a href="petreceri-private-braila.html">PETRECERI PRIVATE</a>                                            
+                                        <li><a class="active" href="centru-de-agrement-braila.html">AGREMENT</a></li>
+                                        <li><a href="#">ȘEDINȚE FOTO</a>
+                                            <ul class="sub-menu-width">
+                                                <li><a href="sedinte-foto-cu-cai-braila.html">ȘEDINȚE FOTO CU CAI</a></li>
+                                                <li><a href="studio-foto-craciun-braila.html">STUDIO FOTO CRĂCIUN</a></li>
+                                            </ul>
+                                        </li>
+                                        <li><a href="petreceri-private-braila.html">PETRECERI PRIVATE</a></li>
                                         <li><a href="contact-gallop.html">CONTACT</a></li>
                                     </ul>
                                 </nav>
                             </div>
                         </div>
-                        <div class="col-lg-3">
-                            <div class="social-icon-style social-mrg-dec-2 social-font-dec social-icon-right">
-                                <a href="https://www.facebook.com/gallopromania" target="_blank" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
-                                <a href="https://www.instagram.com/gallopromania" target="_blank" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                        <div class="col-xl-2 col-lg-2">
+                            <div class="header-right-wrap header-right-flex">
+                                <div class="social-icon-style social-mrg-dec-2 social-font-dec">
+                                    <a href="https://www.facebook.com/gallopromania" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa fa-facebook"></i></a>
+                                    <a href="https://www.instagram.com/gallopromania" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
+                                </div>
+                                <div class="same-style same-style-mrg-dec">
+                                    <a class="clickalbe-button-active" href="#" aria-label="Deschide informații contact" aria-expanded="false"><i class="fa fa-bars"></i></a>
+                                </div>
                             </div>
                         </div>
                     </div>
@@ -129,16 +159,14 @@
                         <div class="col-6">
                             <div class="mobile-logo mobile-logo-width">
                                 <a href="index.html">
-                                    <img loading="lazy" decoding="async" alt="Gallop by Cristina Duțu" width="150" src="assets/images/gallop-logo-m.webp">
+                                    <img decoding="async" alt="Gallop by Cristina Duțu" width="130" height="31" src="assets/images/gallop-logo-m.webp">
                                 </a>
                             </div>
                         </div>
                         <div class="col-6">
                             <div class="header-right-wrap header-right-flex">
                                 <div class="same-style">
- 
-                                <div class="same-style">
-                                    <a class="mobile-menu-button-active" href="#"><i class="fa fa-bars"></i></a>
+                                    <a class="mobile-menu-button-active" href="#" aria-label="Deschide meniul" aria-expanded="false"><i class="fa fa-bars"></i></a>
                                 </div>
                             </div>
                         </div>
@@ -168,9 +196,9 @@
                     <div class="aside-contact-info">
                         <ul>
                             <li><i class=" ti-alarm-clock "></i>Luni - Duminica: 9:00 - 19:00</li>
-                            <li><i class=" ti-email "></i>contact@gallop-romania.ro</li>
+                            <li><i class=" ti-email "></i>contact@gallopromania.ro</li>
                             <li><i class=" ti-mobile " href="tel:0758892573"></i>0758 892 573</li>
-                            <li><i class=" ti-home "></i>str. Teilor nr. 1-3, Catier Vidin, Braila</li>
+                            <li><i class=" ti-home "></i>str. Teilor nr. 1-3, Cartier Vidin, Braila</li>
                         </ul>
                     </div>
                     <div class="social-icon-style-2 mb-25">
@@ -178,7 +206,7 @@
                         <a class="instagram" href="https://www.instagram.com/gallopromania" target="_blank" aria-label="Instagram"><i class="fa fa-instagram"></i></a>
                     </div>
                     <div class="copyright copyright-gray-2">
-                        <p>© 2024</a> Toate drepturile rezervate.
+                        <p>© 2026</a> Toate drepturile rezervate.
                     </div>
                 </div>
             </div>
@@ -211,9 +239,9 @@
                         <div class="aside-contact-info">
                         <ul>
                             <li><i class=" ti-alarm-clock "></i>Luni - Duminica: 9:00 - 19:00</li>
-                            <li><i class=" ti-email "></i>contact@gallop-romania.ro</li>
+                            <li><i class=" ti-email "></i>contact@gallopromania.ro</li>
                             <li><i class=" ti-mobile " href="tel:0758892573"></i>0758 892 573</li>
-                            <li><i class=" ti-home "></i>str. Teilor nr. 1-3, Catier Vidin, Braila</li>
+                            <li><i class=" ti-home "></i>str. Teilor nr. 1-3, Cartier Vidin, Braila</li>
                         </ul>
                         </div>
                     <div class="social-icon-style-2 mb-25">
@@ -268,7 +296,7 @@
 								 		 <div class="blog-wrap-4">
                                 <div class="blog-img-4">
                                     <a href="#">
-                                        <img loading="lazy" decoding="async" src="assets/images/agrement-content-1.webp" alt="Agrement Gallop">
+                                        <img loading="lazy" decoding="async" src="assets/images/agrement-content-1.webp" alt="Agrement Gallop" width="870" height="410">
                                     </a>                      
                                 </div>
 												  </div>  
@@ -336,7 +364,7 @@
                         <div class="col-lg-3">
                             <div class="footer-logo">
                                 <a href="index.html">
-                                    <img loading="lazy" decoding="async" src="assets/images/logo-gallop-footer.webp" alt="Logo Gallop">
+                                    <img loading="lazy" decoding="async" src="assets/images/logo-gallop-footer.webp" alt="Logo Gallop" width="150" height="130">
                                 </a>
                             </div>
                         </div>
@@ -367,13 +395,19 @@
                     <div class="row">
                         <div class="col-12">
                             <div class="copyright text-center copyright-ptb">
-                                <p>© 2024 Gallop by Cristina Dutu. <a>Toate drepturile rezervate.</a></p>
+                                <p>© 2026 Gallop by Cristina Dutu. <a>Toate drepturile rezervate.</a></p>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </footer>
+        <!-- Butoane flotante: WhatsApp + apel rapid -->
+        <div class="floating-actions">
+            <a class="fab-whatsapp" href="https://wa.me/40758892573?text=Bun%C4%83%20ziua!%20A%C8%99%20dori%20informa%C8%9Bii%20despre%20serviciile%20Gallop." target="_blank" rel="noopener" aria-label="Scrie-ne pe WhatsApp"><i class="fa fa-whatsapp"></i></a>
+            <a class="fab-call" href="tel:0758892573" aria-label="Sună acum"><i class="fa fa-phone"></i></a>
+        </div>
+
     </div>
         
     </div>

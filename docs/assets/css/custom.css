@@ -1,1 +1,135 @@
-.iconuricai{color:dimgray;margin-right:7px}.titlufacilitati{font-size:14px!important;padding-top:25px}.notasubsol{font-size:12px;font-weight:400;color:rgb(240,100,0)}.titluheadernegru{color:black!important;box-shadow:35px}
+/* ============================================================
+   Gallop Romania — stiluri custom (override peste tema)
+   Editabil in clar; se incarca dupa style.min.css
+   ============================================================ */
+
+/* Pastreaza raportul de aspect dupa adaugarea width/height pe <img> (anti-CLS, anti-distorsiune) */
+img{height:auto}
+
+/* --- Reguli existente --- */
+.iconuricai{color:dimgray;margin-right:7px}
+.titlufacilitati{font-size:14px!important;padding-top:25px}
+.notasubsol{font-size:12px;font-weight:400;color:rgb(240,100,0)}
+.titluheadernegru{color:black!important;box-shadow:35px}
+
+/* ============================================================
+   1. HEADER COMPACT + STICKY
+   ============================================================ */
+.header-area.sticky-header{
+    position:-webkit-sticky;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:#fff;
+    box-shadow:0 2px 10px rgba(0,0,0,.07);
+    transition:box-shadow .3s ease, padding .3s ease;
+}
+
+/* Inaltime meniu redusa: tema seta line-height 167px (header urias) */
+.header-large-device .menu-lh-3>nav>ul>li>a{line-height:72px}
+.header-area.header-scrolled .menu-lh-3>nav>ul>li>a{line-height:58px}
+
+/* Logo compact, cu raport de aspect corect (1920x461) */
+.header-large-device .logo img{width:150px;height:auto;display:inline-block}
+.header-area.header-scrolled .logo img{width:128px}
+
+/* Meniu pe un singur rand: spatiere mai stransa + fara wrap */
+.header-large-device .main-menu>nav>ul{white-space:nowrap}
+.header-large-device .main-menu-padding-1>nav>ul>li{padding:0 16px}
+@media (min-width:992px) and (max-width:1199px){
+    .header-large-device .main-menu-padding-1>nav>ul>li{padding:0 10px}
+    .header-large-device .main-menu>nav>ul>li>a{font-size:10px;letter-spacing:1px}
+}
+
+/* Iconite social in header, aliniate vertical cu meniul */
+.header-large-device .header-right-wrap.header-right-flex{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:6px;
+}
+.header-large-device .social-icon-style a{margin-left:16px;font-size:15px}
+.header-large-device .same-style-mrg-dec{margin-left:16px}
+
+/* Header mobil mai subtire */
+.header-small-device{padding:12px 0!important}
+.mobile-logo.mobile-logo-width a img{width:120px;height:auto}
+
+/* ============================================================
+   2. HERO / SLIDER mai jos pe desktop
+   ============================================================ */
+@media (min-width:992px){
+    .slider-height-3{height:600px}
+}
+
+/* ============================================================
+   3. FOOTER COMPACT
+   ============================================================ */
+.footer-area .footer-top.pt-50{padding-top:32px}
+.footer-area .footer-top.pb-50{padding-bottom:28px}
+.footer-area.section-padding-1 .container-fluid{padding:0 40px}
+.footer-botoom .copyright-ptb{padding:6px 0 8px}
+.footer-menu{margin:12px 0 6px}
+
+/* ============================================================
+   4. BUTON WHATSAPP FLOTANT + APEL MOBIL
+   ============================================================ */
+.floating-actions{
+    position:fixed;
+    right:18px;
+    bottom:18px;
+    z-index:1200;
+    display:flex;
+    flex-direction:column;
+    gap:12px;
+}
+.floating-actions a{
+    width:54px;
+    height:54px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-size:26px;
+    box-shadow:0 4px 14px rgba(0,0,0,.25);
+    transition:transform .2s ease, box-shadow .2s ease;
+    text-decoration:none;
+}
+.floating-actions a:hover{transform:scale(1.08);box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.floating-actions .fab-whatsapp{background:#25D366}
+.floating-actions .fab-call{background:#b8863b;display:none}
+
+/* Pe mobil afisam si butonul de apel rapid */
+@media (max-width:767px){
+    .floating-actions .fab-call{display:flex}
+    .floating-actions a{width:50px;height:50px;font-size:23px}
+}
+
+/* ============================================================
+   5. GALERIE — cursor de zoom pe imaginile din lightbox
+   ============================================================ */
+.shop-instagram-wrap a[href]:not([href="#"]){cursor:zoom-in}
+
+/* ============================================================
+   6. FORMULAR — label-uri accesibile ascunse vizual
+   ============================================================ */
+.visually-hidden{
+    position:absolute!important;
+    width:1px;height:1px;
+    padding:0;margin:-1px;
+    overflow:hidden;
+    clip:rect(0,0,0,0);
+    white-space:nowrap;border:0;
+}
+
+/* ============================================================
+   7. HARTA CONTACT
+   ============================================================ */
+.contact-map iframe{
+    width:100%;
+    height:340px;
+    border:0;
+    border-radius:8px;
+    display:block;
+}
