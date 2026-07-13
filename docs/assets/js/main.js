@@ -19,3 +19,26 @@ var sliderrange=$('#slider-range');var amountprice=$('#amount');$(function(){sli
 itemToggler();var $easyzoom=$('.easyzoom').easyZoom();$('.pro-dec-big-img-slider').slick({slidesToShow:1,slidesToScroll:1,arrows:false,draggable:false,fade:false,asNavFor:'.product-dec-slider , .product-dec-slider-2',});$('.product-dec-slider').slick({slidesToShow:4,slidesToScroll:1,vertical:true,asNavFor:'.pro-dec-big-img-slider',dots:false,focusOnSelect:true,fade:false,prevArrow:'<span class="pro-dec-icon pro-dec-prev"><i class="ti-arrow-down"></i></span>',nextArrow:'<span class="pro-dec-icon pro-dec-next"><i class="ti-arrow-up"></i></span>',responsive:[{breakpoint:767,settings:{}},{breakpoint:420,settings:{autoplay:true,slidesToShow:2,}}]});$('.product-dec-slider-2').slick({slidesToShow:4,slidesToScroll:1,asNavFor:'.pro-dec-big-img-slider',dots:false,focusOnSelect:true,fade:false,prevArrow:'<span class="pro-dec-icon pro-dec-prev"><i class="ti-arrow-left"></i></span>',nextArrow:'<span class="pro-dec-icon pro-dec-next"><i class="ti-arrow-right"></i></span>',responsive:[{breakpoint:767,settings:{}},{breakpoint:420,settings:{autoplay:true,slidesToShow:2,}}]});$('.img-popup').magnificPopup({type:'image',gallery:{enabled:true}});$('.related-product-active').owlCarousel({loop:true,nav:false,autoplay:false,autoplayTimeout:5000,item:5,margin:20,responsive:{0:{items:1},576:{items:2},768:{items:2},992:{items:3},1200:{items:4},1500:{items:5}}})
 $('.sidebar-active').stickySidebar({topSpacing:0,bottomSpacing:30,minWidth:991,});$('.register-active').on('click',function(e){e.preventDefault();$('.register-form-wrap').slideToggle(900);});$('.checkout-click1').on('click',function(e){e.preventDefault();$('.checkout-login-info').slideToggle(900);});$('.checkout-click3').on('click',function(e){e.preventDefault();$('.checkout-login-info3').slideToggle(1000);});$('.checkout-toggle2').on('click',function(){$('.open-toggle2').slideToggle(1000);});$('.checkout-toggle').on('click',function(){$('.open-toggle').slideToggle(1000);});var checked=$('.sin-payment input:checked')
 if(checked){$(checked).siblings('.payment-box').slideDown(900);};$('.sin-payment input').on('change',function(){$('.payment-box').slideUp(900);$(this).siblings('.payment-box').slideToggle(900);});$.scrollUp({scrollText:'<i class="fa fa-angle-up"></i>',easingType:'linear',scrollSpeed:900,animation:'fade'});})(jQuery);
+/* ===== Gallop custom: header sticky "shrink" + aria-expanded ===== */
+(function () {
+    var header = document.querySelector('.header-area.sticky-header');
+    if (header) {
+        var onScroll = function () {
+            if (window.pageYOffset > 60) {
+                header.classList.add('header-scrolled');
+            } else {
+                header.classList.remove('header-scrolled');
+            }
+        };
+        window.addEventListener('scroll', onScroll, { passive: true });
+        onScroll();
+    }
+    // aria-expanded pe butoanele de meniu
+    var toggles = document.querySelectorAll('.clickalbe-button-active, .mobile-menu-button-active');
+    toggles.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var expanded = btn.getAttribute('aria-expanded') === 'true';
+            btn.setAttribute('aria-expanded', String(!expanded));
+        });
+    });
+})();
