@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /assets/mail-php/
+
+Sitemap: https://gallopromania.ro/sitemap.xml
